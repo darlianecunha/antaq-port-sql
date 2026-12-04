@@ -2,7 +2,7 @@
 
 **Reproducible DuckDB star-schema warehouse of Brazilian port operations, mirroring the ANTAQ open microdata, with documented SQL queries that reproduce port-sector indicators**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20709577.svg)](https://doi.org/10.5281/zenodo.20709577)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20709576.svg)](https://doi.org/10.5281/zenodo.20709576)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org)
 [![DuckDB](https://img.shields.io/badge/SQL-DuckDB-yellow.svg)](https://duckdb.org)
@@ -88,7 +88,7 @@ Or interactively in `notebooks/01_explore.ipynb`. To rebuild from scratch, delet
 
 Metadata in [`CITATION.cff`](CITATION.cff).
 
-> Cunha, D. R. (2026). *antaq-port-sql: a reproducible SQL warehouse of Brazilian port operations* (Version 1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20709577
+> Cunha, D. R. (2026). *antaq-port-sql: a reproducible SQL warehouse of Brazilian port operations* (Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20709576
 
 ## Author and licence
 
